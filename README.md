@@ -1,11 +1,11 @@
-## Hi, I'm Calvin 👋
+## hey, I'm Calvin 👋
 
-Founder of **[Boring Work](https://boringwork.sg)**: AI automation for Singapore SMEs.
+This is my personal corner of the internet. I build stuff I actually use, mostly to fix my own small annoyances, then keep tinkering with it.
 
-I build the tools that take boring admin off people's plates: quotations, order entry, supplier invoices, stock reorders and chasing payments.
+Lately: a fantasy football helper, a UFC picks league for my mates, a trip bill splitter, and way too many automations.
 
-Most of what I build is private client work, so the activity graph below is the best view of what I'm up to.
+Most of it lives in private repos, so the green squares below are the best proof I'm actually shipping.
 
-**Stack:** Claude · Python · TypeScript · Supabase · Google Apps Script · Webflow
+Usually building with Claude, Python, TypeScript, Supabase and Google Apps Script.
 
-**Find me:** [boringwork.sg](https://boringwork.sg)
+Day job: [Boring Work](https://boringwork.sg)
